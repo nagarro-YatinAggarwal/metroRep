@@ -4,26 +4,7 @@ import org.example.Store.Bank;
 import org.example.Store.MetroCardStore;
 import org.example.Store.PersonStore;
 import org.example.Store.TripHistory
-import org.example.entity.BankAccount
-import org.example.entity.MetroCard;
-import org.example.entity.Person;
-import org.example.entity.Trip;
 
-import java.time.LocalDate;
-import java.time.LocalDateTime;
-import java.util.Date;
-import java.util.Optional;
-import java.util.Scanner;
-import java.util.UUID;
-
-
-@GetMapping("/hello")
-public String hello(){
-    return "hello";
-}
-public class Main {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
         for(;;){
             System.out.println("Press numeric key to perform action");
             System.out.println("1. Create a person");
